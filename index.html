@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIS Lab - Reconfigurable Intelligent Surface</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="hdr">
+  <div class="brand"><i></i>RIS<span>Lab</span></div>
+  <nav id="tabs" role="tablist"></nav>
+  <div class="zoom" title="Zoom 50-250% (Ctrl+scroll)">
+    <button id="zout" aria-label="Zoom out">&minus;</button>
+    <span id="zval">100%</span>
+    <button id="zin" aria-label="Zoom in">+</button>
+    <button id="zreset" aria-label="Reset zoom">Reset</button>
+  </div>
+</header>
+<main id="main"></main>
+<div id="themeToggle" title="Theme"><button id="themeBtn" aria-label="Toggle theme"></button></div>
+
+<!-- No external libraries, fonts, CDNs or network calls. Plain scripts so it opens from disk. -->
+<script src="js/core.js"></script>
+<script src="js/phys.js"></script>
+<script src="js/tab1-what.js"></script>
+<script src="js/tab2-hardware.js"></script>
+<script src="js/tab3-phase.js"></script>
+<script src="js/tab4-workflow.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
