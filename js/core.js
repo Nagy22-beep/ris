@@ -5,7 +5,7 @@
 window.RIS = (function () {
   const R = { tabs: [], z: 1, C: {}, theme: 'dark', P: {}, active: null, TAU: Math.PI * 2, stages: [] };
 
-  /* ---------- URL params: ?theme=light&tab=phase#V=5&zoom=1.5 ---------- */
+  /* ---------- URL  ---------- */
   (function parse() {
     const s = location.search.replace(/^\?/, '') + '&' + location.hash.replace(/^#/, '');
     s.split('&').forEach(kv => {
