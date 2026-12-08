@@ -1,8 +1,6 @@
 'use strict';
 /* =====================================================================
-   RIS Lab - core
-   Params (hash + query), theme, zoom + pan, canvas stage, small UI kit.
-   No external libraries. No network calls. Works from file://
+   RIS Lab - cor
    ===================================================================== */
 window.RIS = (function () {
   const R = { tabs: [], z: 1, C: {}, theme: 'dark', P: {}, active: null, TAU: Math.PI * 2, stages: [] };
